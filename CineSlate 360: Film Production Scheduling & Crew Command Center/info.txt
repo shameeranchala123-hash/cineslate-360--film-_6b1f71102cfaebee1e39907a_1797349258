@@ -1,0 +1,1 @@
+The project title is entered in the deliverable form, along with fields for description and due week. The Add Deliverable button is used to submit the entry and track overall project submission progress.
